@@ -1,0 +1,9 @@
+GEOparse
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+matplotlib
+seaborn
+gprofiler-official
